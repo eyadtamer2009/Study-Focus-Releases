@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="شعار Study Focus" width="140">
+</p>
+
 <h1 align="center">Study Focus</h1>
 
 <p align="center">
@@ -37,7 +41,17 @@
 
 ## لقطات الشاشة
 
-سيتم إضافة صور التطبيق هنا لاحقًا.
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><img src="assets/screenshots/screenshot-01.png" alt="مؤقت التركيز" width="250"><br>مؤقت التركيز</td>
+    <td align="center" width="33%"><img src="assets/screenshots/screenshot-02.png" alt="المتراكم الدراسي" width="250"><br>المتراكم الدراسي</td>
+    <td align="center" width="33%"><img src="assets/screenshots/screenshot-03.png" alt="الإحصائيات" width="250"><br>الإحصائيات</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="assets/screenshots/screenshot-04.png" alt="الجدول الأسبوعي" width="250"><br>الجدول الأسبوعي</td>
+    <td align="center" width="33%"><img src="assets/screenshots/screenshot-05.png" alt="المهام والامتحانات" width="250"><br>المهام والامتحانات</td>
+  </tr>
+</table>
 
 ---
 
